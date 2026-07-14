@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|d:\\acer\\h\u1ECDc ph\u1EA7n\\n\u0103m 2_hk2\\l\u1EADp tr\u00ECnh window\\\u0111\u1ED3 \u00E1n\\management system\\coffeemanagement\\mangagecoffee\\mangagecoffee\\uicoffee\\home\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|solutionrelative:mangagecoffee\\uicoffee\\home\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\mangagecoffee\\ado.net\\bll\\usersbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|solutionrelative:mangagecoffee\\ado.net\\bll\\usersbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\mangagecoffee\\ado.net\\dal\\usersdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|solutionrelative:mangagecoffee\\ado.net\\dal\\usersdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\mangagecoffee\\ado.net\\dal\\db_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|solutionrelative:mangagecoffee\\ado.net\\dal\\db_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\mangagecoffee\\uicoffee\\login\\login_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|solutionrelative:mangagecoffee\\uicoffee\\login\\login_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\mangagecoffee\\ado.net\\bll\\bl_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16ABC55A-F443-4CE7-B0CC-71EE8DE59DA7}|MangageCoffee\\MangageCoffee.csproj|solutionrelative:mangagecoffee\\ado.net\\bll\\bl_menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.cs",
+              "DocumentMoniker": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\UICoffee\\Home\\Home.cs",
+              "RelativeDocumentMoniker": "MangageCoffee\\UICoffee\\Home\\Home.cs",
+              "ToolTip": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\UICoffee\\Home\\Home.cs",
+              "RelativeToolTip": "MangageCoffee\\UICoffee\\Home\\Home.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAYwGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T09:57:21.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login_add.cs",
+              "DocumentMoniker": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\UICoffee\\Login\\Login_add.cs",
+              "RelativeDocumentMoniker": "MangageCoffee\\UICoffee\\Login\\Login_add.cs",
+              "ToolTip": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\UICoffee\\Login\\Login_add.cs",
+              "RelativeToolTip": "MangageCoffee\\UICoffee\\Login\\Login_add.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAewBYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T09:41:48.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BL_Menu.cs",
+              "DocumentMoniker": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\ADO.NET\\BLL\\BL_Menu.cs",
+              "RelativeDocumentMoniker": "MangageCoffee\\ADO.NET\\BLL\\BL_Menu.cs",
+              "ToolTip": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\ADO.NET\\BLL\\BL_Menu.cs",
+              "RelativeToolTip": "MangageCoffee\\ADO.NET\\BLL\\BL_Menu.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T09:29:03.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersBLL.cs",
+              "DocumentMoniker": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\ADO.NET\\BLL\\UsersBLL.cs",
+              "RelativeDocumentMoniker": "MangageCoffee\\ADO.NET\\BLL\\UsersBLL.cs",
+              "ToolTip": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\ADO.NET\\BLL\\UsersBLL.cs*",
+              "RelativeToolTip": "MangageCoffee\\ADO.NET\\BLL\\UsersBLL.cs*",
+              "ViewState": "AgIAALsAAAAAAAAAAAAWwNEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T09:28:41.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersDAL.cs",
+              "DocumentMoniker": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\ADO.NET\\DAL\\UsersDAL.cs",
+              "RelativeDocumentMoniker": "MangageCoffee\\ADO.NET\\DAL\\UsersDAL.cs",
+              "ToolTip": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\ADO.NET\\DAL\\UsersDAL.cs*",
+              "RelativeToolTip": "MangageCoffee\\ADO.NET\\DAL\\UsersDAL.cs*",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAswLgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T09:28:26.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DB_Main.cs",
+              "DocumentMoniker": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\ADO.NET\\DAL\\DB_Main.cs",
+              "RelativeDocumentMoniker": "MangageCoffee\\ADO.NET\\DAL\\DB_Main.cs",
+              "ToolTip": "D:\\ACER\\H\u1ECCC PH\u1EA6N\\N\u0103m 2_HK2\\L\u1EADp tr\u00ECnh Window\\\u0110\u1ED3 \u00E1n\\Management System\\CoffeeManagement\\MangageCoffee\\MangageCoffee\\ADO.NET\\DAL\\DB_Main.cs*",
+              "RelativeToolTip": "MangageCoffee\\ADO.NET\\DAL\\DB_Main.cs*",
+              "ViewState": "AgIAAGQAAAAAAAAAAADwv3kAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T09:27:05.115Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
